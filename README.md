@@ -140,7 +140,6 @@ Power BI · DAX · SQL
 <summary><b>Education & professional development</b></summary>
 
 - **MCA – IT**, GLA University · 2024–2026 · CGPA 9.1/10
-- **B.Com – Finance**, VNSGU University · 2020–2023
 - Data Engineer Associate Certificate
 - Apache Spark Programming with PySpark and Databricks
 - Azure Data Factory for Data Engineers
